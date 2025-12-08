@@ -81,3 +81,10 @@ void loop()
     delay(2000);
     gate.write(0);       // close gate
   } 
+ else 
+  {
+    Serial.println("ACCESS DENIED");
+    digitalWrite(buzzerPin, HIGH);
+    delay(1000);
+    digitalWrite(buzzerPin, LOW);
+  }
