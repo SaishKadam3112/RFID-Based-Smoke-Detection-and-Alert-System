@@ -69,3 +69,6 @@ void loop()
     UID.toUpperCase();
     UID += " ";
   }
+
+ Serial.print("Card UID: ");
+ Serial.println(UID);
