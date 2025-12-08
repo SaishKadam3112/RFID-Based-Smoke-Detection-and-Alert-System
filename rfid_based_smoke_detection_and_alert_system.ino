@@ -10,3 +10,6 @@ Servo gate;
 
 int smokePin = A0;
 int buzzerPin = 7;
+
+String allowedUID1 = "23 A1 48 30 ";
+String allowedUID2 = "63 E8 6D F5 ";
