@@ -16,3 +16,7 @@ String allowedUID2 = "63 E8 6D F5 ";
 
 int thresholdValue = 300;
 bool smokeAlert = false;  // flag to track smoke state
+
+void setup() 
+{
+  Serial.begin(9600);
