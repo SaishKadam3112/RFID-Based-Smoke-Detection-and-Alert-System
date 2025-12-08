@@ -48,3 +48,12 @@ void loop()
     digitalWrite(buzzerPin, HIGH);
     gate.write(90);     // Gate opens
   }
+
+ // Smoke cleared
+  if (smokeValue <= thresholdValue && smokeAlert == true) 
+  {
+    smokeAlert = false;
+    Serial.println("Smoke Cleared. Closing Gate.");
+    digitalWrite(buzzerPin, LOW);
+    gate.write(0);      // Gate closes
+  }
