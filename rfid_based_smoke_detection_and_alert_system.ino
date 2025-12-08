@@ -26,3 +26,6 @@ void setup()
 
   gate.attach(6);
   gate.write(0);   // Gate closed
+
+  pinMode(buzzerPin, OUTPUT);
+  pinMode(smokePin, INPUT);
