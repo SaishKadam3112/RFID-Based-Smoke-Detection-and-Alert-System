@@ -72,3 +72,12 @@ void loop()
 
  Serial.print("Card UID: ");
  Serial.println(UID);
+
+  // ---------- ACCESS CHECK ----------
+  if (UID == allowedUID1 || UID == allowedUID2) 
+  {
+    Serial.println("ACCESS GRANTED");
+    gate.write(90);      // open gate
+    delay(2000);
+    gate.write(0);       // close gate
+  } 
