@@ -20,3 +20,6 @@ bool smokeAlert = false;  // flag to track smoke state
 void setup() 
 {
   Serial.begin(9600);
+
+  SPI.begin();
+  rfid.PCD_Init();
