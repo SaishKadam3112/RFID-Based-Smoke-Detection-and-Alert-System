@@ -29,3 +29,6 @@ void setup()
 
   pinMode(buzzerPin, OUTPUT);
   pinMode(smokePin, INPUT);
+
+  Serial.println("System Ready...");
+}
