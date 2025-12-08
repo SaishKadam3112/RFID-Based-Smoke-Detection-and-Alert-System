@@ -80,11 +80,15 @@ void loop()
     gate.write(90);      // open gate
     delay(2000);
     gate.write(0);       // close gate
-  } 
+   } 
  else 
   {
     Serial.println("ACCESS DENIED");
     digitalWrite(buzzerPin, HIGH);
     delay(1000);
     digitalWrite(buzzerPin, LOW);
-  }
+   }
+
+ rfid.PICC_HaltA();
+ rfid.PCD_StopCrypto1();
+}
