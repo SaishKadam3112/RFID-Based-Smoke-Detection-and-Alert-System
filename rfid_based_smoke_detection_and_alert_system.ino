@@ -39,3 +39,12 @@ void loop()
   int smokeValue = analogRead(smokePin);
   Serial.print("Smoke Value: ");
   Serial.println(smokeValue);
+
+  // Smoke detected
+  if (smokeValue > thresholdValue && smokeAlert == false)
+  {
+    smokeAlert = true;
+    Serial.println("SMOKE ALERT!");
+    digitalWrite(buzzerPin, HIGH);
+    gate.write(90);     // Gate opens
+  }
