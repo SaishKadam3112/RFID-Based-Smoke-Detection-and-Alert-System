@@ -23,3 +23,6 @@ void setup()
 
   SPI.begin();
   rfid.PCD_Init();
+
+  gate.attach(6);
+  gate.write(0);   // Gate closed
