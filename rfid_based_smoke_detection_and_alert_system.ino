@@ -13,3 +13,6 @@ int buzzerPin = 7;
 
 String allowedUID1 = "23 A1 48 30 ";
 String allowedUID2 = "63 E8 6D F5 ";
+
+int thresholdValue = 300;
+bool smokeAlert = false;  // flag to track smoke state
