@@ -57,3 +57,15 @@ void loop()
     digitalWrite(buzzerPin, LOW);
     gate.write(0);      // Gate closes
   }
+
+ // ---------- RFID CARD DETECTION ----------
+  if (!rfid.PICC_IsNewCardPresent() || !rfid.PICC_ReadCardSerial())
+    return;
+
+  String UID = "";
+  for (byte i = 0; i < rfid.uid.size; i++)
+  {
+    UID.concat(String(rfid.uid.uidByte[i], HEX));
+    UID.toUpperCase();
+    UID += " ";
+  }
