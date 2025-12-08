@@ -35,3 +35,7 @@ void setup()
 
 void loop() 
 {
+ // ---------- Smoke Detection ----------
+  int smokeValue = analogRead(smokePin);
+  Serial.print("Smoke Value: ");
+  Serial.println(smokeValue);
